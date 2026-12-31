@@ -35,7 +35,7 @@ img{display:block;max-width:100%;height:auto}.pair{position:relative;padding:0 0
 <li><strong>Do I have to create an account?</strong> No. Revia doesn't have accounts of its own.</li>
 <li><strong>Where are my projects?</strong> On your device. The developer doesn't receive them.</li>
 <li><strong>Are there ads?</strong> No, and your data isn't sold.</li>
-<li><strong>What does the developer receive?</strong> What you write to them. Also, if you connect GitHub, they can look up there which accounts have installed the connection of Revia.</li>
+<li><strong>What does the developer receive?</strong> What you write to them and, only if you accept them, crash reports. Also, if you connect GitHub, they can look up there which accounts have installed the connection of Revia.</li>
 <li><strong>Does anything else leave the device?</strong> Your projects, only if you use a feature that needs it: GitHub, Nextcloud, Drime, the AI, or the code agents. They go straight from your device to the service that you choose.</li>
 <li><strong>Is anything sent without my choosing it?</strong> On Android, the Google component that reads the text of screen recordings sends Google technical usage data. It doesn't include the images or the text. Section 4 explains it.</li>
 </ul>
@@ -66,22 +66,36 @@ img{display:block;max-width:100%;height:auto}.pair{position:relative;padding:0 0
 <p>There is no data protection officer, because it isn't mandatory in this case.</p>
 <p>The developer is the controller of the data in section 2. With the features in section 3, your device talks directly to a service that you choose, and that service processes the data under its own policy.</p>
 <h2>2. Which data does the developer receive, what for, and for how long?</h2>
-<p>Revia doesn't send crash reports or usage statistics to the developer.</p>
-<h3>2.1. What you send</h3>
+<p>Revia doesn't send usage statistics to the developer.</p>
+<h3>2.1. Crash reports</h3>
+<p>They're off until you accept them. The app asks you once. Failures from before your permission aren't sent. When Revia closes because of an error or, on Android, also when it freezes, it sends:</p>
+<ul>
+<li>The type of error, in which part of the program it happened, and when.</li>
+<li>The version of Revia, the system, and its version.</li>
+<li>On Android, the manufacturer, brand, and model of the device, the type of processor, and the memory.</li>
+<li>A random number, different in each report.</li>
+</ul>
+<p>They don't include the message of the error, your designs, screenshots, or texts, the names of your projects or repositories, your accounts, or an identifier of you or the device. Sentry receives them and keeps them on behalf of the developer. Your IP address reaches Sentry with the connection, but it isn't kept in the report.</p>
+<ul>
+<li><strong>Purpose</strong>: to find and fix failures.</li>
+<li><strong>Legal basis</strong>: your consent (Article 6(1)(a) of the GDPR). You can withdraw it whenever you want in Settings &gt; Crash reports. The app stops sending them and deletes the ones that were waiting.</li>
+<li><strong>Retention</strong>: each report is deleted after 90 days at most.</li>
+</ul>
+<h3>2.2. What you send</h3>
 <p>If you write to the developer, they receive your email address and what you tell them. On Android, the option "Diagnóstico de captura" keeps on the device the last 64 technical events of the recordings, with the model and the versions of Android and of the app, without images, audio, or comments. It's off until you turn it on, and it doesn't leave the device until you share it with whoever you choose.</p>
 <ul>
 <li><strong>Purpose</strong>: to answer you and solve the problem.</li>
 <li><strong>Legal basis</strong>: the legitimate interest in answering whoever writes (Article 6(1)(f) of the GDPR) and, if you exercise a right, the legal obligation to respond (Article 6(1)(c)).</li>
 <li><strong>Retention</strong>: until your question is solved and one year after that at most, unless a law requires keeping it for longer.</li>
 </ul>
-<h3>2.2. The connection with GitHub</h3>
+<h3>2.3. The connection with GitHub</h3>
 <p>The connection with GitHub is an application that the developer registered on GitHub. That's why GitHub lets them look up which accounts have installed it, and whether it's for all their repositories or only some. Whoever registers an application like this could also, technically, ask GitHub for access to the authorized repositories. The developer doesn't do it, and doesn't copy that list or use it for anything else.</p>
 <ul>
 <li><strong>Purpose</strong>: to make the connection work and keep it secure.</li>
 <li><strong>Legal basis</strong>: providing the feature that you ask for (Article 6(1)(b) of the GDPR).</li>
 <li><strong>Retention</strong>: the list is on GitHub, and your account leaves it when you uninstall the application there.</li>
 </ul>
-<h3>2.3. The website</h3>
+<h3>2.4. The website</h3>
 <p>The website of Revia has no cookies, forms, or statistics. It's hosted on GitHub Pages, and GitHub logs the IP address of its visitors for security, under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. The developer doesn't receive those addresses. The legal basis is the legitimate interest in offering the page securely (Article 6(1)(f) of the GDPR).</p>
 <h2>3. Which data goes to the services that you choose?</h2>
 <p>None of these features is on until you use it. With all of them, the service also receives your IP address. Not every version of Revia has every feature.</p>
@@ -124,7 +138,7 @@ img{display:block;max-width:100%;height:auto}.pair{position:relative;padding:0 0
 <p><strong>The screen.</strong> When you record it, the app keeps the video, images of it, what you point at, and what you say, as text. Private information can appear, such as notifications. To avoid it, choose to record a single app when Android asks you.</p>
 <p>On Android, the app uses these permissions:</p>
 <ul>
-<li><strong>Internet and network state</strong>: for the features in sections 3 and 4, and so that large projects wait for Wi-Fi.</li>
+<li><strong>Internet and network state</strong>: for the features in sections 2, 3, and 4, and so that large projects wait for Wi-Fi.</li>
 <li><strong>Microphone</strong>: only while you speak to annotate or record.</li>
 <li><strong>Recording the screen</strong>: Android asks you every time.</li>
 <li><strong>Appearing on top of other apps</strong>: to point at things in the app that you record.</li>
@@ -133,12 +147,13 @@ img{display:block;max-width:100%;height:auto}.pair{position:relative;padding:0 0
 </ul>
 <p>On Windows, Linux, and macOS, it only uses the microphone when you dictate.</p>
 <h2>6. Who is the data shared with?</h2>
-<p>The data that the developer receives isn't sold or handed over, unless the law requires it. The rest goes to the services in sections 3 and 4.</p>
+<p>The data that the developer receives isn't sold or handed over, unless the law requires it. <a href="https://sentry.io/privacy/">Sentry</a> (Functional Software, Inc.) processes the crash reports on their behalf. The rest goes to the services in sections 3 and 4.</p>
 <h2>7. Are there international transfers?</h2>
+<p>The crash reports are kept in Germany. Sentry is a company in the United States, and could process them from there or from other countries. It relies on the EU-US Data Privacy Framework and on the standard contractual clauses of the European Commission, as <a href="https://sentry.io/astro-assets/trust/International-Data-Transfers-With-Sentry-2025-12-26.pdf">its document on transfers</a> explains.</p>
 <p>GitHub, OpenAI, Anthropic, Google, and the site of the voice model may process data outside the European Economic Area, mostly in the United States. Their policies explain the safeguards. If you use a Nextcloud or a server of your own, it depends on where it is.</p>
 <h2>8. What are your rights?</h2>
-<p>You can ask for access to your data, for its rectification or erasure, for the restriction of its processing, and for its portability, and you can object to processing based on legitimate interest.</p>
-<p>Write to <a href="mailto:hello@cpsaul.com">hello@cpsaul.com</a>. It's free, and you'll get an answer within one month.</p>
+<p>You can ask for access to your data, for its rectification or erasure, for the restriction of its processing, and for its portability, and you can object to processing based on legitimate interest. You can also withdraw your consent at any time, without affecting what was done before.</p>
+<p>Write to <a href="mailto:hello@cpsaul.com">hello@cpsaul.com</a>. It's free, and you'll get an answer within one month. The crash reports have nothing that identifies you, so it may not be possible to know which one is yours.</p>
 <p>If you think that your data isn't handled properly, you can complain to the <a href="https://www.aepd.es">Spanish Data Protection Agency</a> or to the authority of your country.</p>
 <p>For the data in a service of sections 3 and 4, contact that service.</p>
 <h2>9. How do you delete your data?</h2>
@@ -149,12 +164,14 @@ img{display:block;max-width:100%;height:auto}.pair{position:relative;padding:0 0
 <li><strong>On GitHub</strong>: delete the files in the repository. Earlier commits can still have them. To remove the permission, uninstall the application and revoke its authorization in the settings of your GitHub account.</li>
 <li><strong>ChatGPT</strong>: sign out in the app. The identifier of the installation stays on the device until you clear the data of the app or uninstall it. What OpenAI has is managed in the settings of your account.</li>
 <li><strong>In a code agent</strong>: delete the connection in the app, and revoke the token in that service.</li>
+<li><strong>Crash reports</strong>: they're deleted on their own within the time in section 2.1.</li>
 </ul>
 <h2>10. Is your data secure?</h2>
 <p>The connections are encrypted. On Android, the sessions and tokens are kept encrypted with the keystore of the system. On Windows, Linux, and macOS they're also kept encrypted, but the key is in another file of your user: a program that runs with your account could read it. The projects aren't encrypted on the device, only in the copy on Nextcloud and Drime.</p>
 <p>No system is infallible. Lock your device and keep the password of the copy safe: the developer can't recover it.</p>
 <h2>11. Do you have to give data? And if you're a minor?</h2>
-<p>You don't have to. Without the data that a feature needs, only that feature stops working. The services in section 3 have their own minimum ages.</p>
+<p>You don't have to. Without the data that a feature needs, only that feature stops working. Without the crash reports, the app works the same.</p>
+<p>To accept the crash reports you have to be the age that the law of your country requires, which is 14 in Spain. If you're younger, your parent or guardian has to accept them. The services in section 3 have their own minimum ages.</p>
 <p>The developer makes no automated decisions and does no profiling.</p>
 <h2>12. Links and changes</h2>
 <p>The app and this policy have links to other sites, which have their own policies. So does the site that you download the app from.</p>

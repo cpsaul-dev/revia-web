@@ -35,7 +35,7 @@ img{display:block;max-width:100%;height:auto}.pair{position:relative;padding:0 0
 <li><strong>¿Tengo que crear una cuenta?</strong> No. Revia no tiene cuentas propias.</li>
 <li><strong>¿Dónde están mis proyectos?</strong> En tu dispositivo. El desarrollador no los recibe.</li>
 <li><strong>¿Hay publicidad?</strong> No, y tus datos no se venden.</li>
-<li><strong>¿Qué recibe el desarrollador?</strong> Lo que tú le escribas. Además, si conectas GitHub, puede consultar allí qué cuentas han instalado la conexión de Revia.</li>
+<li><strong>¿Qué recibe el desarrollador?</strong> Lo que tú le escribas y, solo si los aceptas, informes de fallos. Además, si conectas GitHub, puede consultar allí qué cuentas han instalado la conexión de Revia.</li>
 <li><strong>¿Sale algo más del dispositivo?</strong> Tus proyectos, solo si usas una función que lo necesita: GitHub, Nextcloud, Drime, la IA o los agentes de código. Van directamente de tu dispositivo al servicio que eliges.</li>
 <li><strong>¿Hay algo que se envíe sin que yo lo elija?</strong> En Android, el componente de Google que lee el texto de las grabaciones de pantalla le envía datos técnicos de uso. No incluyen las imágenes ni el texto. Lo explica el apartado 4.</li>
 </ul>
@@ -66,22 +66,36 @@ img{display:block;max-width:100%;height:auto}.pair{position:relative;padding:0 0
 <p>No hay un delegado de protección de datos, porque no es obligatorio en este caso.</p>
 <p>El desarrollador es responsable de los datos del apartado 2. En las funciones del apartado 3, tu dispositivo se comunica directamente con un servicio que tú eliges, y ese servicio trata los datos según su propia política.</p>
 <h2>2. ¿Qué datos recibe el desarrollador, para qué y durante cuánto tiempo?</h2>
-<p>Revia no envía informes de fallos ni estadísticas de uso al desarrollador.</p>
-<h3>2.1. Lo que tú envías</h3>
+<p>Revia no envía estadísticas de uso al desarrollador.</p>
+<h3>2.1. Informes de fallos</h3>
+<p>Están desactivados hasta que los aceptas. La app te lo pregunta una vez. No se envían los fallos anteriores a tu permiso. Cuando Revia se cierra por un error o, en Android, también cuando se bloquea, envía:</p>
+<ul>
+<li>El tipo de error, en qué parte del programa ocurrió y cuándo.</li>
+<li>La versión de Revia, el sistema y su versión.</li>
+<li>En Android, el fabricante, la marca y el modelo del dispositivo, el tipo de procesador y la memoria.</li>
+<li>Un número aleatorio, distinto en cada informe.</li>
+</ul>
+<p>No incluyen el mensaje del error, tus diseños, capturas o textos, los nombres de tus proyectos o repositorios, tus cuentas ni un identificador tuyo o del dispositivo. Los recibe Sentry, que los guarda por encargo del desarrollador. Tu dirección IP llega a Sentry con la conexión, pero no se guarda en el informe.</p>
+<ul>
+<li><strong>Finalidad</strong>: encontrar y corregir fallos.</li>
+<li><strong>Base jurídica</strong>: tu consentimiento (artículo 6.1.a del RGPD). Puedes retirarlo cuando quieras en Ajustes &gt; Informes de fallos. La app deja de enviarlos y borra los que estaban pendientes.</li>
+<li><strong>Conservación</strong>: cada informe se borra como máximo a los 90 días.</li>
+</ul>
+<h3>2.2. Lo que tú envías</h3>
 <p>Si escribes al desarrollador, recibe tu dirección de correo y lo que le cuentes. En Android, la opción «Diagnóstico de captura» guarda en el dispositivo los últimos 64 eventos técnicos de las grabaciones, con el modelo, la versión de Android y la de la app, sin imágenes, audio ni comentarios. Está desactivada hasta que la activas, y no sale del dispositivo hasta que tú la compartes con quien elijas.</p>
 <ul>
 <li><strong>Finalidad</strong>: responderte y resolver el problema.</li>
 <li><strong>Base jurídica</strong>: el interés legítimo en atender a quien escribe (artículo 6.1.f del RGPD) y, si ejerces un derecho, la obligación legal de atenderlo (artículo 6.1.c).</li>
 <li><strong>Conservación</strong>: hasta resolver tu consulta y, como máximo, un año después, salvo que una ley obligue a conservarlo más tiempo.</li>
 </ul>
-<h3>2.2. La conexión con GitHub</h3>
+<h3>2.3. La conexión con GitHub</h3>
 <p>La conexión con GitHub es una aplicación registrada por el desarrollador en GitHub. Por eso GitHub le permite consultar qué cuentas la han instalado y si es para todos sus repositorios o solo para algunos. Quien registra una aplicación así también podría, técnicamente, pedir a GitHub acceso a los repositorios autorizados. El desarrollador no lo hace, y tampoco copia esa lista ni la usa para otra cosa.</p>
 <ul>
 <li><strong>Finalidad</strong>: que la conexión funcione y sea segura.</li>
 <li><strong>Base jurídica</strong>: prestar la función que pides (artículo 6.1.b del RGPD).</li>
 <li><strong>Conservación</strong>: la lista está en GitHub, y tu cuenta sale de ella cuando desinstalas la aplicación allí.</li>
 </ul>
-<h3>2.3. La página web</h3>
+<h3>2.4. La página web</h3>
 <p>La web de Revia no tiene cookies, formularios ni estadísticas. Está alojada en GitHub Pages, y GitHub registra la dirección IP de quien la visita por seguridad, según su <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>. El desarrollador no recibe esas direcciones. La base jurídica es el interés legítimo en ofrecer la página de forma segura (artículo 6.1.f del RGPD).</p>
 <h2>3. ¿Qué datos van a los servicios que tú eliges?</h2>
 <p>Ninguna de estas funciones está activada hasta que la usas. En todas, el servicio recibe además tu dirección IP. No todas las versiones de Revia incluyen todas las funciones.</p>
@@ -124,7 +138,7 @@ img{display:block;max-width:100%;height:auto}.pair{position:relative;padding:0 0
 <p><strong>La pantalla.</strong> Al grabarla se guardan el vídeo, imágenes de ella, lo que señalas y lo que dices, en texto. Puede aparecer información privada, como notificaciones. Para evitarlo, elige «Una aplicación» cuando Android te pregunte qué grabar.</p>
 <p>En Android, la app usa estos permisos:</p>
 <ul>
-<li><strong>Internet y estado de la red</strong>: para las funciones de los apartados 3 y 4, y para que los proyectos grandes esperen al wifi.</li>
+<li><strong>Internet y estado de la red</strong>: para las funciones de los apartados 2, 3 y 4, y para que los proyectos grandes esperen al wifi.</li>
 <li><strong>Micrófono</strong>: solo mientras hablas para anotar o grabar.</li>
 <li><strong>Grabar la pantalla</strong>: Android te lo pregunta cada vez.</li>
 <li><strong>Mostrarse sobre otras apps</strong>: para señalar encima de la app que grabas.</li>
@@ -133,12 +147,13 @@ img{display:block;max-width:100%;height:auto}.pair{position:relative;padding:0 0
 </ul>
 <p>En Windows, Linux y macOS, solo usa el micrófono cuando dictas.</p>
 <h2>6. ¿A quién se comunican los datos?</h2>
-<p>Los datos que recibe el desarrollador no se venden ni se ceden, salvo obligación legal. Los demás van a los servicios de los apartados 3 y 4.</p>
+<p>Los datos que recibe el desarrollador no se venden ni se ceden, salvo obligación legal. Los informes de fallos los trata, por encargo suyo, <a href="https://sentry.io/privacy/">Sentry</a> (Functional Software, Inc.). Los demás van a los servicios de los apartados 3 y 4.</p>
 <h2>7. ¿Hay transferencias internacionales?</h2>
+<p>Los informes de fallos se guardan en Alemania. Sentry es una empresa de Estados Unidos, y podría tratarlos desde allí o desde otros países. Se apoya en el Marco de Privacidad de Datos entre la UE y Estados Unidos y en las cláusulas contractuales tipo de la Comisión Europea, según explica en <a href="https://sentry.io/astro-assets/trust/International-Data-Transfers-With-Sentry-2025-12-26.pdf">su documento sobre transferencias</a>.</p>
 <p>GitHub, OpenAI, Anthropic, Google y el sitio del modelo de voz pueden tratar datos fuera del Espacio Económico Europeo, sobre todo en Estados Unidos. Sus políticas explican con qué garantías. Si usas un Nextcloud o un servidor propio, depende de dónde esté.</p>
 <h2>8. ¿Qué derechos tienes?</h2>
-<p>Puedes pedir el acceso a tus datos, su rectificación o supresión, la limitación de su tratamiento y su portabilidad, y oponerte a los tratamientos basados en el interés legítimo.</p>
-<p>Escribe a <a href="mailto:hello@cpsaul.com">hello@cpsaul.com</a>. Es gratis, y recibirás una respuesta en el plazo de un mes.</p>
+<p>Puedes pedir el acceso a tus datos, su rectificación o supresión, la limitación de su tratamiento y su portabilidad, y oponerte a los tratamientos basados en el interés legítimo. También puedes retirar tu consentimiento en cualquier momento, sin que eso afecte a lo que se hizo antes.</p>
+<p>Escribe a <a href="mailto:hello@cpsaul.com">hello@cpsaul.com</a>. Es gratis, y recibirás una respuesta en el plazo de un mes. Los informes de fallos no llevan nada que te identifique, así que puede que no sea posible saber cuál es el tuyo.</p>
 <p>Si crees que tus datos no se tratan bien, puedes reclamar ante la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a> o la autoridad de tu país.</p>
 <p>Para los datos que están en un servicio de los apartados 3 y 4, dirígete a ese servicio.</p>
 <h2>9. ¿Cómo borras tus datos?</h2>
@@ -149,12 +164,14 @@ img{display:block;max-width:100%;height:auto}.pair{position:relative;padding:0 0
 <li><strong>En GitHub</strong>: borra los archivos en el repositorio. Los commits anteriores pueden conservarlos. Para retirar el permiso, desinstala la aplicación y revoca su autorización en los ajustes de tu cuenta de GitHub.</li>
 <li><strong>En ChatGPT</strong>: cierra la sesión en la app. El identificador de la instalación se queda en el dispositivo hasta que borras los datos de la app o la desinstalas. Lo que tenga OpenAI se gestiona en los ajustes de tu cuenta.</li>
 <li><strong>En un agente de código</strong>: elimina la conexión en la app, y anula el token en ese servicio.</li>
+<li><strong>Informes de fallos</strong>: se borran solos en el plazo del apartado 2.1.</li>
 </ul>
 <h2>10. ¿Están seguros tus datos?</h2>
 <p>Las conexiones van cifradas. En Android, las sesiones y los tokens se guardan cifrados con el almacén de claves del sistema. En Windows, Linux y macOS también se guardan cifrados, pero la clave está en otro archivo de tu usuario: un programa que se ejecute con tu cuenta podría leerla. Los proyectos no se cifran en el dispositivo, solo en la copia de Nextcloud y Drime.</p>
 <p>Ningún sistema es infalible. Bloquea tu dispositivo y guarda bien la contraseña de la copia: el desarrollador no puede recuperarla.</p>
 <h2>11. ¿Es obligatorio dar datos? ¿Y si eres menor?</h2>
-<p>No es obligatorio. Sin los datos que necesita una función, solo deja de funcionar esa función. Los servicios del apartado 3 tienen sus propias edades mínimas.</p>
+<p>No es obligatorio. Sin los datos que necesita una función, solo deja de funcionar esa función. Sin los informes de fallos, la app funciona igual.</p>
+<p>Para aceptar los informes de fallos tienes que tener la edad que pide la ley de tu país, que en España son 14 años. Si tienes menos, tiene que aceptarlos tu padre, tu madre o quien te tutele. Los servicios del apartado 3 tienen sus propias edades mínimas.</p>
 <p>El desarrollador no toma decisiones automatizadas ni elabora perfiles.</p>
 <h2>12. Enlaces y cambios</h2>
 <p>La app y esta política tienen enlaces a otros sitios, que tienen sus propias políticas. El sitio desde el que descargues la app, también.</p>
